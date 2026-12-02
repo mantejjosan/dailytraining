@@ -1,8 +1,8 @@
-# Daily Training
+# Four Week TRCS102 Daily Training Record
 
-Browse the daily training reports for my TRCS102 training at Ralson (India) Ltd
+I worked on Oracle databases, forms, and reports using SQL and PL/SQL. Below are the daily training reports for my training at Ralson (India) Ltd.
 
-## Daily logs
+## Daily Record
 
 -   [Day 01](days/day01.md)
 -   [Day 02](days/day02.md)
